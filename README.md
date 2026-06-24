@@ -1,3 +1,3 @@
 # AIforResearch
 
-This AI use RAG for request
+This System is used to answer questions about of sientific research.
